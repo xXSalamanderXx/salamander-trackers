@@ -13,10 +13,12 @@ http://torrentsmd.com:8080/announce
 http://tr.highstar.shop:80/announce
 http://tr.nyacat.pw:80/announce
 http://tracker.23794.top:6969/announce
+http://tracker.bittor.pw:1337/announce
 http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 http://tracker.edkj.club:6969/announce
+http://tracker.internetwarriors.net:1337/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.opentrackr.org:1337/announce
@@ -37,7 +39,6 @@ https://open.ftorrent.com:443/announce
 https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 https://tr.abiir.top:443/announce
-https://tr.burnabyhighstar.com:443/announce
 https://tr.nyacat.pw:443/announce
 https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
@@ -50,6 +51,7 @@ https://tracker.nekomi.cn:443/announce
 https://tracker.pmman.tech:443/announce
 https://tracker.qingwapt.org:443/announce
 https://tracker.vectahosting.eu:443/announce
+https://tracker.yume-hatsuyuki.moe:443/announce
 https://tracker.zhuqiy.com:443/announce
 https://tracker1.520.jp:443/announce
 udp://52.58.128.163:6969/announce
@@ -65,6 +67,7 @@ udp://discover.curiousfacts.blog:6969/announce
 udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 udp://explodie.org:6969/announce
+udp://hidden.torrentonline.cc:42069/announce
 udp://ipv4announce.sktorrent.eu:6969/announce
 udp://ipv6.govt.hu:6969/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -108,7 +111,6 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.farted.net:6969/announce
 udp://tracker.filemail.com:6969/announce
 udp://tracker.flatuslifir.is:6969/announce
-udp://tracker.fnix.net:6969/announce
 udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 udp://tracker.ixuexi.click:6969/announce
@@ -127,6 +129,7 @@ udp://tracker.t-rb.org:6969/announce
 udp://tracker.torrent.eu.org:451/announce
 udp://tracker.torrents.observer:80/announce
 udp://tracker.transfur.org:6969/announce
+udp://tracker.tryhackx.org:6969/announce
 udp://tracker.wildkat.net:6969/announce
 udp://tracker.willy.pro:6969/announce
 udp://tracker1.itzmx.com:8080/announce
