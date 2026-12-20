@@ -31,9 +31,10 @@ It currently uses the **ALL** category from both upstream providers.
 - [XIU2 / TrackersListCollection — all.txt](https://cf.trackerslist.com/all.txt)
 
 
-## ✨ What This List Does
+## ✨ Benefits of Using Salamander Trackers
 
-- Combines trackers from multiple popular sources
+- No need to manually update your trackers list, add the URL into your torrent client and trackers will always stay up to date!
+- Combines trackers from trusted sources
 - Removes duplicate entries
 - Keeps things simple with one ready-to-use file
 - Refreshes automatically every 24 hours
